@@ -1,0 +1,7 @@
+{
+  "name": "Academician He Zuhua Research Lab",
+  "description": "A professional academic website for Academician He Zuhua's research group, focusing on plant immunity and crop disease resistance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
